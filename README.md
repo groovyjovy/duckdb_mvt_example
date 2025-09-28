@@ -1,0 +1,1 @@
+BASE_PATH='/duckdb_mvt' pnpm run build

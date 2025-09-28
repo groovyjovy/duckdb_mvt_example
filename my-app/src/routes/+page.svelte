@@ -135,10 +135,12 @@
 				<h2 class="text-lg font-semibold mb-3">ファイルを読み込む</h2>
 				<div class="space-y-3">
 					<!-- ドラッグ&ドロップエリア -->
-					<div 
+					<div
 						ondragover={handleDragOver}
 						ondragleave={handleDragLeave}
 						ondrop={handleDrop}
+						role="region"
+						aria-label="ファイルドロップエリア"
 						class="p-8 border-2 border-dashed rounded-lg transition-colors {isDragging ? 'border-blue-500 bg-blue-50' : 'border-gray-300'}"
 					>
 						<div class="text-center">
